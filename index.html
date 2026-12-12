@@ -1,50 +1,83 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr-ca">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio - TIM-2026</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fascinate&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&display=swap" rel="stylesheet">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
 </head>
 <body>
     <header>
-        <h1>Portfolio</h1>
+        <div id="logo">
+            <h1>Adele</h1>
+        </div>
         <nav>
-            <a href="jeu">Animation et interactivité en jeu</a>
-            <a href="">Création vidéo</a>
-            <a href="">Conception graphique et imagerie matricielle</a>
-            <a href="">Mise en page web</a>
+            <a href="#jeu"><ion-icon name="game-controller-outline"></ion-icon></a>
+            <a href="#video"><ion-icon name="videocam-outline"></ion-icon></a>
+            <a href="#image"><ion-icon name="camera-outline"></ion-icon></a>
+            <a href="#web"><ion-icon name="code-slash-outline"></ion-icon></a>
         </nav>
     </header>
+
+    <div id="img-fond">
+        <img src="" alt="">
+        <div id="portfolio"></div>
+    </div>
+        
     <main>
-        <div id="img-fond">
-            <img src="" alt="">
-        </div>
-
         <div id="intro">
-            <img src="" alt="">
-            <div id="cont-p">
-
+            <div id="pfp"></div>
+            <div id="p-intro">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum magni soluta iste obcaecati officia nemo aspernatur, aliquam fuga quibusdam! Natus nemo illo non reprehenderit omnis vel delectus quasi iste. Doloremque asperiores rem placeat natus. Nulla consectetur ipsam dolores pariatur quia eius voluptates molestias reprehenderit, est rem rerum ad corrupti quis nobis modi ea blanditiis impedit id, molestiae itaque? Corrupti voluptatem soluta laudantium similique ipsum fugiat, ratione fugit aliquam commodi hic? Necessitatibus alias repudiandae reprehenderit tempore ad hic illum, ipsa qui quam sunt corporis quo repellat animi provident illo voluptates reiciendis modi quisquam quia? Numquam explicabo pariatur animi ea maiores fuga!</p>
             </div>
         </div>
 
         <section id="jeu">
-            <div class="img-titre"></div>
+            <div class="titre">
+                <h2>Animation et intéractivité en jeu</h2>
+            </div>
+            <h3 class="presentation">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus beatae tenetur minima quo mollitia qui quibusdam aut laborum soluta ex vero error reprehenderit magnam omnis facere eum, optio eveniet et accusamus cupiditate quod quam unde? Deleniti aperiam minima fuga.</h3>
+            <div class="jeu-parties"></div>
+            <div class="jeu-parties"></div>
         </section>
 
         <section id="video">
-            <div class="img-titre"></div>
+            <div class="titre">
+                 <h2>Création vidéo</h2>
+            </div>
+             <h3 class="presentation">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus beatae tenetur minima quo mollitia qui quibusdam aut laborum soluta ex vero error reprehenderit magnam omnis facere eum, optio eveniet et accusamus cupiditate quod quam unde? Deleniti aperiam minima fuga.</h3>
+            <div class="video-parties"></div>
+            <div class="video-parties"></div>
         </section>
 
         <section id="image">
-            <div class="img-titre"></div>
+            <div class="titre">
+                 <h2>Conception graphique et imagerie matricielle</h2>
+            </div>
+             <h3 class="presentation">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus beatae tenetur minima quo mollitia qui quibusdam aut laborum soluta ex vero error reprehenderit magnam omnis facere eum, optio eveniet et accusamus cupiditate quod quam unde? Deleniti aperiam minima fuga.</h3>
+            <div class="image-parties">
+                <div id="galerie"></div>
+            </div>
         </section>
 
         <section id="web">
-            <div class="img-titre"></div>
+            <div class="titre">
+                 <h2>Mise en page web</h2>
+            </div>
+             <h3 class="presentation">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus beatae tenetur minima quo mollitia qui quibusdam aut laborum soluta ex vero error reprehenderit magnam omnis facere eum, optio eveniet et accusamus cupiditate quod quam unde? Deleniti aperiam minima fuga.</h3>
+            <div class="web-parties"></div>
         </section>
-
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio voluptatum, iste nulla commodi sapiente ullam totam sequi veniam sed nesciunt praesentium natus aspernatur alias quisquam quaerat magnam cumque voluptates aliquam! Debitis provident culpa, ipsam omnis reprehenderit dolore non est quod quia unde accusantium quidem quo quisquam officia eveniet perspiciatis? Eaque cumque vitae maiores perspiciatis molestias culpa minus eligendi. Accusamus perferendis repellendus sapiente similique excepturi iure, sequi nihil ipsam. Est, maiores!</p>
     </main>
+
+    <footer>
+        <div id="infos_footer"></div>
+        <forms></forms>
+    </footer>
 </body>
 </html>
