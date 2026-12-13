@@ -180,35 +180,51 @@
                 neque illo alias similique, placeat expedita aliquam sint!
               </p>
             </div>
-            <div id="galerie"></div>
-            <h3 class="sous-titre">
-              Versions optimisées pour différents formats
-            </h3>
-            <div class="image-cont-img-fig">
-              <div id="image-img-web">
-                <figure>
-                  <figcaption>Web</figcaption>
-                </figure>
-              </div>
-              <div id="image-img-insta">
-                <figure>
-                  <figcaption>Instagram</figcaption>
-                </figure>
-              </div>
-              <div id="image-img-mobile">
-                <figure>
-                  <figcaption>Mobile</figcaption>
-                </figure>
-              </div>
-              <div id="image-img-video">
-                <figure>
-                  <figcaption>Vidéo</figcaption>
-                </figure>
-              </div>
-              <div id="image-img-carte">
-                <figure>
-                  <figcaption>Carte</figcaption>
-                </figure>
+            <div id="galerie">
+              <h3 class="sous-titre">
+                Versions optimisées pour différents formats
+              </h3>
+              <div class="image-cont-img-fig">
+                <div id="image-img-web">
+                  <figure>
+                    <img
+                      src="assets/img/MarailletAdele_Web.jpg"
+                      alt="Version adaptée au web"
+                    />
+                  </figure>
+                </div>
+                <div id="image-img-insta">
+                  <figure>
+                    <img
+                      src="assets/img/MarailletAdele_Instagram.jpg"
+                      alt="Version adaptée à Instagram"
+                    />
+                  </figure>
+                </div>
+                <div id="image-img-mobile">
+                  <figure>
+                    <img
+                      src="assets/img/MarailletAdele_Mobile.jpg"
+                      alt="Version adaptée au mobile"
+                    />
+                  </figure>
+                </div>
+                <div id="image-img-video">
+                  <figure>
+                    <img
+                      src="assets/img/MarailletAdele_Video.jpg"
+                      alt="Version adaptée au format vidéo"
+                    />
+                  </figure>
+                </div>
+                <div id="image-img-carte">
+                  <figure>
+                    <img
+                      src="assets/img/Carte-Postale.png"
+                      alt="Version adaptée au format d'une carte postale"
+                    />
+                  </figure>
+                </div>
               </div>
             </div>
           </div>
@@ -241,7 +257,36 @@
           ab recusandae nostrum nisi illum ex dolore excepturi qui delectus. In.
         </p>
       </div>
-      <forms> </forms>
+      <form action="traiter" method="" class="formulaire-contact">
+            <h2>Contactez-moi!</h2>
+            <h4>Questions ou commentaires, je vous réponderai!</h4>
+
+            <div class="champ">
+                <label for="nom">Nom :</label>
+                <input type="text" id="nom" name="nom" placeholder="Ex: Steve LePoisson" required>
+            </div>
+
+            <div class="champ">
+                <label for="courriel">Courriel :</label>
+                <input type="email" id="courriel" nom="courriel" placeholder="Ex: stevelepoisson@gmail.ca" required>
+            </div>
+
+            <div class="champ">
+                <label for="nombre">Nombre de places :</label>
+                <input type="number" id="nombre" name="number" min="1" max="5" required>
+            </div>
+
+            <div class="champ">
+                <label for="theme">Thèmes qui vous intéresse le plus :</label>
+                <select name="theme" id="sujet">
+                    <option value="pyramides">La construction des pyramides</option>
+                    <option value="mythologie">Dieux et mythologie égyptienne</option>
+                    <option value="hieroglyphes">Le déchiffrement des hiéroglyphes</option>
+                    <option value="reines">Les reines et femmes de pouvoir</option>
+                </select>
+            </div>
+            <button type="submit" aria-label="Confirmer mon inscription">Envoyer</button>
+        </form>
     </footer>
   </body>
 </html>
