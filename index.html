@@ -78,7 +78,9 @@
           <div class="jeu-parties">
             <h3 class="sous-titre">Le bonhomme pendu</h3>
             <div class="jeu-cont-p-img">
-              <div class="jeu-img"></div>
+              <div class="jeu-img">
+                <img src="assets/img/B.P..png" alt="Jeu du bonhomme pendu" />
+              </div>
               <p>
                 Lorem, ipsum dolor sit amet consectetur adipisicing elit. Libero
                 dolores quibusdam quia! Corrupti laboriosam alias molestias
@@ -96,7 +98,12 @@
           <div class="jeu-parties">
             <h3 class="sous-titre">Projet final: Fight or Flight</h3>
             <div class="jeu-cont-p-img">
-              <div class="jeu-img"></div>
+              <div class="jeu-img">
+                <img
+                  src="assets/img/Fight-or-Flight.png"
+                  alt="Jeu Fight or Flight"
+                />
+              </div>
               <p>
                 Lorem, ipsum dolor sit amet consectetur adipisicing elit. Libero
                 dolores quibusdam quia! Corrupti laboriosam alias molestias
@@ -136,7 +143,26 @@
                 Nesciunt aliquid nobis et! Facere maxime placeat accusamus
                 repellat.
               </p>
-              <div class="video-img"></div>
+              <div class="video-img">
+                <iframe
+                  width="560"
+                  height="315"
+                  src="https://www.youtube.com/embed/TFBpMY-Lf0E?si=t6uDDVre0PLiYZKQ"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="
+                    accelerometer;
+                    autoplay;
+                    clipboard-write;
+                    encrypted-media;
+                    gyroscope;
+                    picture-in-picture;
+                    web-share;
+                  "
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </div>
             </div>
           </div>
           <div class="video-parties">
@@ -170,7 +196,12 @@
           <div class="image-parties">
             <h3 class="sous-titre">Projet final et l'épreuve finale</h3>
             <div class="image-cont-p-img">
-              <div id="image-img"></div>
+              <div id="image-img">
+                <img
+                  src="assets/img/Maraillet-adele_TP3.jpg"
+                  alt="Projet final"
+                />
+              </div>
               <p>
                 Lorem ipsum dolor sit amet consectetur adipisicing elit.
                 Corrupti temporibus expedita, alias ullam nam incidunt esse quo
@@ -244,49 +275,73 @@
           <div class="web-parties"></div>
         </section>
       </div>
-    </main>
 
-    <footer>
-      <div id="infos_footer">
-        <h3>Infos</h3>
-        <p>
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis
-          facilis sequi dolor minus libero hic atque. Facere repellat,
-          asperiores corporis fuga fugit obcaecati aspernatur? Ipsam quia labore
-          sit enim, totam, dicta omnis rerum veniam culpa maxime ea fugit ipsum
-          ab recusandae nostrum nisi illum ex dolore excepturi qui delectus. In.
-        </p>
-      </div>
-      <form action="traiter" method="" class="formulaire-contact">
-            <h2>Contactez-moi!</h2>
-            <h4>Questions ou commentaires, je vous réponderai!</h4>
+      <footer>
+        <div id="infos-footer">
+          <h3>Infos</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis
+            facilis sequi dolor minus libero hic atque. Facere repellat,
+            asperiores corporis fuga fugit obcaecati aspernatur? Ipsam quia
+            labore sit enim, totam, dicta omnis rerum veniam culpa maxime ea
+            fugit ipsum ab recusandae nostrum nisi illum ex dolore excepturi qui
+            delectus. In.
+          </p>
+        </div>
+        <form action="traiter" method="" class="formulaire-contact">
+          <h2>Contactez-moi!</h2>
+          <h4>Questions ou commentaires, je vous réponderai!</h4>
 
-            <div class="champ">
-                <label for="nom">Nom :</label>
-                <input type="text" id="nom" name="nom" placeholder="Ex: Steve LePoisson" required>
-            </div>
+          <div class="champ">
+            <label for="nom">Nom :</label>
+            <input
+              type="text"
+              id="nom"
+              name="nom"
+              placeholder="Ex: Steve LePoisson"
+              required
+            />
+          </div>
 
-            <div class="champ">
-                <label for="courriel">Courriel :</label>
-                <input type="email" id="courriel" nom="courriel" placeholder="Ex: stevelepoisson@gmail.ca" required>
-            </div>
+          <div class="champ">
+            <label for="courriel">Courriel :</label>
+            <input
+              type="email"
+              id="courriel"
+              nom="courriel"
+              placeholder="Ex: stevelepoisson@gmail.ca"
+              required
+            />
+          </div>
 
-            <div class="champ">
-                <label for="nombre">Nombre de places :</label>
-                <input type="number" id="nombre" name="number" min="1" max="5" required>
-            </div>
+          <div class="champ">
+            <label for="nombre">Nombre de places :</label>
+            <input
+              type="number"
+              id="nombre"
+              name="number"
+              min="1"
+              max="5"
+              required
+            />
+          </div>
 
-            <div class="champ">
-                <label for="theme">Thèmes qui vous intéresse le plus :</label>
-                <select name="theme" id="sujet">
-                    <option value="pyramides">La construction des pyramides</option>
-                    <option value="mythologie">Dieux et mythologie égyptienne</option>
-                    <option value="hieroglyphes">Le déchiffrement des hiéroglyphes</option>
-                    <option value="reines">Les reines et femmes de pouvoir</option>
-                </select>
-            </div>
-            <button type="submit" aria-label="Confirmer mon inscription">Envoyer</button>
+          <div class="champ">
+            <label for="theme">Thèmes qui vous intéresse le plus :</label>
+            <select name="theme" id="sujet">
+              <option value="pyramides">La construction des pyramides</option>
+              <option value="mythologie">Dieux et mythologie égyptienne</option>
+              <option value="hieroglyphes">
+                Le déchiffrement des hiéroglyphes
+              </option>
+              <option value="reines">Les reines et femmes de pouvoir</option>
+            </select>
+          </div>
+          <button type="submit" aria-label="Confirmer mon inscription">
+            Envoyer
+          </button>
         </form>
-    </footer>
+      </footer>
+    </main>
   </body>
 </html>
